@@ -1,3 +1,8 @@
+print("===Calculadora Simples===\n")
+
+n1 = float(input("Digite o primeiro número: "))
+n2 = float(input("Digite o segundo número: "))
+
 def escolher_operacao() -> str:
     opcoes = {
         "1": "+",
@@ -13,10 +18,12 @@ print("4) Divisão (/)")
 print("0) Sair")
 operacao = input("\nDigite aqui: ")
 
-if operacao == "0": 
-    print("Saindo...") 
-    raise SystemExit 
+if operacao == "0":
+    print("Saindo...")
+    raise SystemExit
 
+n1 = float(input("Digite o primeiro número: "))
+n2 = float(input("Digite o segundo número: "))
 res = None
 
 if operacao == "1":
